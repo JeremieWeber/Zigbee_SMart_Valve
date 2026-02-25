@@ -1,0 +1,26 @@
+# Precompiled objects
+*.obj
+*.o
+*.a
+*.lib
+
+# Output
+*.elf
+*.hex
+*.bin
+
+# Temporary folders
+build/
+bin/
+temp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
